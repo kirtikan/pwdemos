@@ -6,7 +6,6 @@
 */
 
 import { test, expect } from "@playwright/test";
-import { request } from "node:http";
 
 //1. No Auth
 test("public api - No Auth", async ({ request }) => {
