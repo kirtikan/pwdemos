@@ -1,0 +1,11 @@
+{
+  bookingid: 921,
+  booking: {
+    firstname: 'Kirti',
+    lastname: 'Kan',
+    totalprice: 111,
+    depositpaid: true,
+    bookingdates: { checkin: '2026-01-01', checkout: '2026-02-01' },
+    additionalneeds: 'Breakfast'
+  }
+}

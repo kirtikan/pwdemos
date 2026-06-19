@@ -1,0 +1,11 @@
+{
+  bookingid: 2708,
+  booking: {
+    firstname: 'Robyn',
+    lastname: 'Wuckert',
+    totalprice: 1000,
+    depositpaid: false,
+    bookingdates: { checkin: '2026-06-12', checkout: '2026-06-17' },
+    additionalneeds: 'Breakfast'
+  }
+}

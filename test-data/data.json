@@ -1,0 +1,22 @@
+[
+    {
+        "email": "laura.taylor1234@example.com",
+        "pwd": "test123",
+        "validity": "valid"
+    },
+    {
+        "email": "invaliduser@example.com",
+        "pwd": "test321",
+        "validity": "invalid"
+    },
+    {
+        "email": "validuser@example.com",
+        "pwd": "testxyz",
+        "validity": "invalid"
+    },
+    {
+        "email": "",
+        "pwd": "",
+        "validity": "invalid"
+    }
+]

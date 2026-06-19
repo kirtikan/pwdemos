@@ -1,0 +1,7 @@
+{
+  firstname: 'Sally',
+  lastname: 'Jones',
+  totalprice: 595,
+  depositpaid: false,
+  bookingdates: { checkin: '2016-07-03', checkout: '2018-04-04' }
+}

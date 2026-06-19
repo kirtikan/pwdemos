@@ -1,0 +1,19 @@
+hi {
+  firstname: 'Morgan',
+  lastname: 'Rosenbaum',
+  totalprice: 173,
+  depositpaid: [Function: bound boolean],
+  bookingdates: { checkin: '2026-06-12', checkout: '2026-06-17' },
+  additionalneeds: 'Breakfast'
+}
+APIResponse: 500 Internal Server Error
+  Content-Length: 21
+  Content-Type: text/plain; charset=utf-8
+  Date: Fri, 12 Jun 2026 07:13:41 GMT
+  Etag: W/"15-/6VXivhc2MKdLfIkLcUE47K6aH0"
+  Nel: {"report_to":"heroku-nel","response_headers":["Via"],"max_age":3600,"success_fraction":0.01,"failure_fraction":0.1}
+  Report-To: {"group":"heroku-nel","endpoints":[{"url":"https://nel.heroku.com/reports?s=ueV4WdCAzs0mj5qiSfq%2FEYwLYkEToxqYm26hEhOIbP8%3D\u0026sid=c46efe9b-d3d2-4a0c-8c76-bfafa16c5add\u0026ts=1781248421"}],"max_age":3600}
+  Reporting-Endpoints: heroku-nel="https://nel.heroku.com/reports?s=ueV4WdCAzs0mj5qiSfq%2FEYwLYkEToxqYm26hEhOIbP8%3D&sid=c46efe9b-d3d2-4a0c-8c76-bfafa16c5add&ts=1781248421"
+  Server: Heroku
+  Via: 1.1 heroku-router
+  X-Powered-By: Express
