@@ -1,4 +1,5 @@
 /*
+Ways to authenticate API requests:
 1. No Auth
 2. Basic Auth/Preemptive Auth (username or Passowrd)
 3. Bearer Token
